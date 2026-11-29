@@ -1,6 +1,6 @@
-# GRAFOV GROUP — UNIVERSAL CODEX WEBSITE LAUNCH MASTER PROMPT v3.2
+# GRAFOV GROUP — UNIVERSAL CODEX WEBSITE LAUNCH MASTER PROMPT v3.3
 
-Updated: November 22, 2026 · Owner: Dmitry Grafov / Grafov Group
+Updated: November 28, 2026 · Owner: Dmitry Grafov / Grafov Group
 
 Use this entire document as one Codex project instruction. Complete the project inputs first; leave optional inputs blank when unknown. It is self-contained and does not assume access to earlier conversations. For new projects, this version supersedes older universal defaults. Explicit instructions for the current brand, approved assets, and later owner decisions take precedence over these defaults, subject to the environment's governing instructions.
 
@@ -165,7 +165,7 @@ Apply these shared preferences while giving each brand its own composition:
 - Use uppercase primary navigation and buttons, concise labels, rounded buttons, and restrained iconography unless the approved design specifies otherwise. A radius around 12 px is a starting point, not a universal requirement. Buttons should share the brand's visual language while remaining recognizable controls, distinct from the logo. When asked to make them smaller, reduce visual bulk without sacrificing legibility or usable targets; aim for at least 44 × 44 CSS px for standalone touch controls as a design preference, not a claim about the WCAG AA minimum.
 - Omit gratuitous arrow decorations from buttons, links, cards, and headings. Preserve functional direction indicators such as menu disclosure controls when needed.
 - Use one consistent header, primary menu, and footer across equivalent routes. Highlight the active item without changing the menu's contents. Translate labels without changing the underlying navigation structure.
-- Put the visible FR / EN language control in the top utility bar, with an accessible position on mobile. Give the logo enough size and contrast to remain legible.
+- Keep a prominent EN / FR language switch in the header’s top utility bar on every page, visible and keyboard-accessible on desktop and mobile. Give the logo enough size and contrast to remain legible.
 - Default commercial navigation to concise offering, audience, location, and resource categories that actually exist. Put ABOUT in the footer by default and omit redundant “OUR” in menu/footer labels. Give ownership/editorial information more prominence where a regulated or information resource needs it.
 - Build a focused hero with a specific proposition, short supporting copy, relevant imagery, and one primary action. At typical laptop sizes, let the next section become apparent without making the hero cramped. Test height and crop on real viewports rather than applying a fixed full-screen hero everywhere.
 - Make the mobile menu align correctly, scroll safely, close predictably on selection or Escape, restore focus appropriately, and work by keyboard. Test expandable groups and long French labels at narrow widths. Sticky call/quote actions must respect device safe areas and not cover content, form fields, focus indicators or media controls.
@@ -283,11 +283,13 @@ Launch complete Canadian English and natural Canadian French appropriate for Qu�
 
 Translate body content, menus, buttons, forms, validation/errors, confirmations, notifications, policy text, metadata, accessibility labels, downloads intended for both audiences, and meaningful text in graphics. Preserve brand names and technical terms where appropriate. Use a shared terminology record and check French fit in the actual design.
 
-Use stable locale routes, normally /en/ and /fr/, with a route-equivalence map and localized slugs where useful. Switching language should open the corresponding page, not send every visitor to the homepage. Remember a chosen language where appropriate; do not force IP-based redirects or prevent visitors from choosing.
+Open the bare domain (`/`) directly on the English homepage. Serve it at the root or redirect straight to its canonical English URL, normally `/en/`. Never insert a language-choice landing page, splash screen or interstitial. Browser language, location and previous language choices must leave the root’s English destination unchanged.
+
+Use stable locale routes, normally `/en/` and `/fr/`, with a route-equivalence map and localized slugs where useful. Honour an explicit French URL on first visit and reload. The EN / FR switch opens the current page’s equivalent in the selected language and preserves safe offering context.
 
 Implement correct document language, fully qualified reciprocal en-CA/fr-CA hreflang alternates including self references, and a sensible x-default where applicable. Each genuine translated page normally has its own self-canonical URL. Do not canonicalize all French pages to English. Generate alternates only for real equivalent pages that exist.
 
-Test the entire French enquiry journey and header/mobile layout, including catalogue states, package choices, media descriptions and error messages. Check narrow mobile widths such as 320 and 390 CSS px, tablet navigation and long labels without clipping or horizontal scrolling. A language switch should retain the visitor's page and safe offering context. Treat an untranslated required interaction as a launch defect. Do not claim professional linguistic review if none occurred; identify any material specialist-language review still needed.
+Test the entire French enquiry journey and header/mobile layout, including catalogue states, package choices, media descriptions and error messages. Check narrow mobile widths such as 320 and 390 CSS px, tablet navigation and long labels without clipping or horizontal scrolling. In fresh private sessions with English and French browser settings, open the bare domain and verify that the English homepage appears immediately. Open a French deep link directly, reload it, and switch to its English equivalent and back. Revisit the root after choosing French and verify that it still opens in English. Treat an untranslated required interaction as a launch defect. Do not claim professional linguistic review if none occurred; identify any material specialist-language review still needed.
 
 ## 13. SEARCH DISCOVERY, STRUCTURED DATA, AND ANSWERS
 

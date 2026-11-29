@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.3 — November 28, 2026
+
+- Set English as the entry language at the bare domain for all bilingual websites. Sections 6 and 12 require a visible EN / FR switch, corresponding translated pages and direct access to French URLs.
+- Added private-session checks for English and French browser settings, French deep links and returning to the root after choosing French.
+
 ## 3.2 — November 22, 2026
 
 - Added people-first E-E-A-T instructions to section 3 for new projects, existing sites and derived master prompts. Practical examples distinguish the evidence needs of an enquiry page, a comparison, a case study and high-impact guidance.
